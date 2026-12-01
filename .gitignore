@@ -1,0 +1,36 @@
+# Build izlaz
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+publish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Logovi i privremeni fajlovi
+*.log
+*.tmp
+*.bak
+
+# Test rezultati
+TestResults/
+*.trx
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
