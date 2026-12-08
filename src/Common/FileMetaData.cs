@@ -7,7 +7,7 @@ namespace Zip.Common
 {
     public class FileMetaData
     {
-        public ContentType Type { get; set; }
+        public ContentType Type { get; set; }//message/file
         public string Sender { get; set; }
         public long EncryptedSize { get; set; }
         public DateTime SentAt { get; set; }
