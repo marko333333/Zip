@@ -121,6 +121,10 @@ namespace Zip.Core
             uint result = delayBit;
             delayBit = (top ^ nonLinear) & 1;
             return result;
+            ////^ majority(R1 & 0x8000, (~R1) & 0x4000, R1 & 0x1000) -> 14
+            //^majority((~R2) & 0x10000, R2 & 0x2000, R2 & 0x200) -> 16
+            //^ majority(R3 & 0x40000, R3 & 0x10000, (~R3) & 0x2000) -> 13
+            //https://git.gnumonks.org/cgit/airprobe/tree/gsm-receiver/src/lib/decoder/a5-1-2.h
         }
 
         private void Xor(uint bit)
