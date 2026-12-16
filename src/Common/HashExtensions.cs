@@ -8,7 +8,7 @@ namespace Zip.Common;
 
 public static class HashExtensions
 {
-    public static byte[] ComputeHashing(this IHash hash, ReadOnlySpan<byte> data)
+    public static byte[] ComputeHash(this IHash hash, ReadOnlySpan<byte> data)
     {
         hash.Reset();
         hash.Update(data);
